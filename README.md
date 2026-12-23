@@ -10,7 +10,7 @@
 수업 시간표와 과제 마감을 보여주는 Windows 바탕화면 앱.
 1인 개발, Microsoft Store 무료 배포 중. ([소개 페이지](https://tech-enter12.github.io/))
 
-<a href="https://tech-enter12.github.io/"><img src="https://tech-enter12.github.io/dashboard.png" alt="Homesc 화면" width="680"></a>
+<a href="https://tech-enter12.github.io/"><img src="homesc.png" alt="Homesc 화면" width="680"></a>
 
 <br>
 
